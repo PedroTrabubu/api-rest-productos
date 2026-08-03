@@ -8,11 +8,11 @@
 		<version>3.5.6</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>Apirest_Gestion_Pedidos</groupId>
-	<artifactId>PedroBlanquerCerro-Actividad1</artifactId>
+	<groupId>com.pedroblanquer</groupId>
+	<artifactId>api-rest-productos</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>PedroBlanquerCerro-Actividad1</name>
-	<description>Actividad 1 para la tarea de desarrollo de aplicaciones web</description>
+	<name>api-rest-productos</name>
+	<description>API REST para la gestión de productos, categorías, pedidos y usuarios con Spring Boot y MySQL</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -59,11 +59,6 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>saludo</groupId>
-			<artifactId>01_saludo_Apirest</artifactId>
-			<version>0.0.1-SNAPSHOT</version>
 		</dependency>
 	</dependencies>
 

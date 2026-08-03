@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class PedroBlanquerCerroActividad1Application {
+public class ApiRestProductosApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PedroBlanquerCerroActividad1Application.class, args);
+		SpringApplication.run(ApiRestProductosApplication.class, args);
 	}
 
 }
